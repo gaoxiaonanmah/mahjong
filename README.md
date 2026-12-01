@@ -1,6 +1,10 @@
 # mahjong
 自动麻将机AI识别采集
 
+红外采集、专用数据集、AI 分类模型、时序记录
+
+边缘计算、跨平台部署
+
 gaoxiaonan@protonmail.com
 
 采集图像
